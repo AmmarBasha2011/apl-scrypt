@@ -1,0 +1,20 @@
+{
+  "name": "scrypt",
+  "package": "scrypt",
+  "version": "1.0.0",
+  "title": "مكتبة scrypt — مكتبة scrypt للغة APL للغة APL",
+  "description": "مكتبة scrypt للغة APL. كلمات عربية للغة APL تلف حزمة scrypt.",
+  "entry": "scrypt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scrypt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scrypt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scrypt"
+}
