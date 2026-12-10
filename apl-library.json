@@ -3,7 +3,7 @@
  "package": "scrypt",
  "version": "1.0.0",
  "title": "مكتبة scrypt للغة APL",
- "description": "مكتبة scrypt للغة APL. كلمات عربية للغة APL تلف حزمة scrypt.",
+ "description": "اشتقاق مفاتيح scrypt بأسماء عربية: المعاملات والتشفير.",
  "entry": "scrypt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
